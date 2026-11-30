@@ -1,8 +1,8 @@
-# Customer Feedback Analyzer
+# Pitcher Perfect
 
 ## Project Overview
 
-The Pitcher Perfect Workbook was created as an exercise to explore four questions answered on the ![Pitcher Perfect Insights](ProjectFile/Pitcher%20Perfect%20Insights.docx)
+The Pitcher Perfect Workbook was created as an exercise to explore four questions answered on the [Pitcher Perfect Insights](ProjectFile/Pitcher%20Perfect%20Insights.docx)
 ## Problem Statement
 
 In this Case Study I was placed on the role of a Product Manager at the eponymously named Pitcher Perfect beer distributor. This sets up the business problems that I will address on the insights document.
